@@ -1,0 +1,9 @@
+name: zipline
+version: "0.1.0"
+description: "Upload, list and delete files on Zipline v4.8+"
+author: Felix
+manifest_version: 1
+provides_tools:
+  - zipline_upload
+  - zipline_list
+  - zipline_delete
