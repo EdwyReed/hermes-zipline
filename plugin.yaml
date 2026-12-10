@@ -1,9 +1,21 @@
 name: zipline
-version: "0.1.0"
-description: "Upload, list and delete files on Zipline v4.8+"
+version: "0.2.0"
+description: "Share, preview, download and organize files on Zipline v4.8+"
+python_dependencies:
+  - "Pillow>=10,<14"
 author: Felix
 manifest_version: 1
 provides_tools:
   - zipline_upload
   - zipline_list
   - zipline_delete
+  - zipline_view_image
+  - zipline_view_sheet
+  - zipline_download_item
+  - zipline_folders_list
+  - zipline_folder_create
+  - zipline_folder_update
+  - zipline_folder_delete
+  - zipline_folder_add_files
+  - zipline_folder_remove_files
+  - zipline_file_update
